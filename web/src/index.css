@@ -1,0 +1,34 @@
+:root {
+  --laranja: #CE701B; --laranja-claro: #F1881D; --amarelo: #FDC616;
+  --creme: #F9EBC2; --azul-claro: #A4BCCC; --azul: #0C3453;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--creme); color: var(--azul); font-family: system-ui, sans-serif; }
+a { color: var(--laranja); text-decoration: none; }
+.app { max-width: 600px; margin: 0 auto; min-height: 100vh; background: #fff; padding-bottom: 64px; }
+header { background: var(--azul); padding: 12px 16px; position: sticky; top: 0; z-index: 2; }
+header a { color: var(--amarelo); font-weight: 800; font-size: 1.3rem; }
+main { padding: 12px 16px; }
+h2 { margin: 8px 0 12px; }
+nav { position: fixed; bottom: 0; left: 0; right: 0; max-width: 600px; margin: 0 auto;
+  display: flex; background: var(--azul); }
+nav a { flex: 1; text-align: center; padding: 12px 0; color: var(--azul-claro); font-size: .8rem; }
+nav a.active { color: var(--amarelo); }
+nav a.new { color: var(--azul); background: var(--amarelo); font-weight: 700; }
+.card { border: 1px solid var(--azul-claro); border-radius: 12px; padding: 12px; margin-bottom: 12px; }
+.card p { margin: 8px 0; white-space: pre-wrap; word-break: break-word; }
+.author span, small { color: #5b7488; }
+.meta { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+.stars button { background: none; border: 0; font-size: 1.5rem; color: var(--azul-claro); padding: 0 2px; cursor: pointer; }
+.stars button.on { color: var(--amarelo); }
+input, textarea { width: 100%; padding: 10px; border: 1px solid var(--azul-claro); border-radius: 8px;
+  font: inherit; margin-bottom: 8px; }
+button.primary { background: var(--laranja); color: #fff; border: 0; border-radius: 8px;
+  padding: 10px 16px; font: inherit; font-weight: 700; cursor: pointer; }
+button.link { background: none; border: 0; color: var(--laranja); padding: 0; cursor: pointer; font: inherit; }
+.row { display: flex; gap: 8px; } .row input { margin: 0; }
+.error { color: #b00020; }
+.comment { border-left: 3px solid var(--azul-claro); padding-left: 10px; margin: 10px 0; }
+.comment p { margin: 4px 0; }
+.replies { margin-left: 6px; }
+.tabs { display: flex; gap: 12px; margin-bottom: 12px; }

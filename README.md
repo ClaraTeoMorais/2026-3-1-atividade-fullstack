@@ -11,7 +11,9 @@
 
 ---
 ## Relato da atividade
-Nome do aluno e seu link do linkedin e github
+Clara Teodósio de Morais
+[Linkedin](https://www.linkedin.com/in/clara-teodosio/)
+[Git Hub](https://github.com/ClaraTeoMorais)
 
 ### Componentes e tecnologias
 
